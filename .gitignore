@@ -1,0 +1,9 @@
+# Les installateurs et archives vont dans les « Releases » GitHub, jamais dans le dépôt.
+*.exe
+*.zip
+*.msi
+
+# Fichiers système
+Thumbs.db
+desktop.ini
+.DS_Store

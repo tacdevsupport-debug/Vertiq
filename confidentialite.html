@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confidentialité — Vertiq</title>
+  <meta name="description" content="Politique de confidentialité de Vertiq / Vertiq Privacy Policy.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="logo.png" alt="">Vertiq</a>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="confidentialite.html" aria-current="page">Confidentialité</a>
+        <a href="conditions.html">Conditions</a>
+        <a href="#en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc wrap">
+    <h1>Politique de confidentialité</h1>
+    <p class="updated">Dernière mise à jour : 21 novembre 2026</p>
+    <a class="lang-switch" href="#en">English version ↓</a>
+
+    <p class="note"><b>En bref :</b> Vertiq fonctionne sur ton ordinateur. Le développeur ne collecte, ne reçoit et ne stocke <b>aucune</b> donnée personnelle. Tes vidéos et tes connexions restent sur ton PC. Quand tu publies, elles vont directement de ton PC vers YouTube, TikTok ou Instagram.</p>
+
+    <h2>1. Qui sommes-nous</h2>
+    <p>Vertiq est une application gratuite pour Windows, éditée par Tac (« nous »). Contact : <a href="mailto:tacdevsupport@gmail.com">tacdevsupport@gmail.com</a>.</p>
+
+    <h2>2. Ce que fait Vertiq de tes données</h2>
+    <ul>
+      <li><b>Tes clips et tes vidéos</b> sont ouverts, modifiés et exportés sur ton ordinateur. Ils ne sont jamais envoyés au développeur.</li>
+      <li><b>Sous-titres automatiques</b> : la transcription de la voix est faite sur ton ordinateur. Le son n'est envoyé nulle part.</li>
+      <li><b>Pas de compte Vertiq</b>, pas de statistiques d'utilisation, pas de publicité, pas de traceurs.</li>
+      <li><b>Journaux et rapports de plantage</b> : ils sont enregistrés uniquement sur ton ordinateur (dossier <code>%LOCALAPPDATA%\Vertiq</code>) et ne sont jamais envoyés automatiquement. Ils ne contiennent ni jeton ni mot de passe.</li>
+    </ul>
+
+    <h2>3. Connexion à tes comptes YouTube, TikTok et Instagram</h2>
+    <p>Pour publier, tu connectes <b>tes propres comptes</b> par la page de connexion officielle de chaque plateforme (OAuth). Vertiq ne voit jamais ton mot de passe. Il reçoit des jetons d'accès, enregistrés <b>uniquement sur ton ordinateur</b> et chiffrés par Windows (DPAPI, lié à ta session Windows).</p>
+    <div class="table-scroll">
+    <table>
+      <tr><th>Plateforme</th><th>Autorisations demandées</th><th>Utilisation</th></tr>
+      <tr><td>YouTube (Google)</td><td><code>youtube.upload</code>, <code>youtube.readonly</code></td><td>Mettre en ligne les vidéos que tu choisis de publier (avec titre, description, visibilité, miniature) ; afficher le nom de ta chaîne dans Vertiq.</td></tr>
+      <tr><td>TikTok</td><td><code>user.info.basic</code>, <code>video.publish</code></td><td>Afficher ton nom TikTok dans Vertiq ; publier les vidéos que tu choisis.</td></tr>
+      <tr><td>Instagram (Meta)</td><td><code>instagram_basic</code>, <code>instagram_content_publish</code>, <code>pages_show_list</code>, <code>pages_read_engagement</code>, <code>business_management</code></td><td>Trouver le compte Instagram professionnel relié à ta Page Facebook, afficher son nom ; publier les Reels que tu choisis.</td></tr>
+    </table>
+    </div>
+    <p>Vertiq n'utilise ces accès que pour les actions que <b>tu</b> déclenches : publier ou programmer une vidéo, afficher le nom du compte connecté. Il ne lit pas tes autres vidéos, tes messages, tes abonnés ni tes statistiques. Il ne publie rien sans ton action.</p>
+    <p><b>Google / YouTube :</b> l'utilisation et le transfert vers toute autre application des informations reçues des API Google par Vertiq respectent les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles d'utilisation des données utilisateur des services d'API Google</a>, y compris les exigences d'utilisation limitée (« Limited Use »). Vertiq utilise les services d'API YouTube. En les utilisant, tu acceptes les <a href="https://www.youtube.com/t/terms">conditions d'utilisation de YouTube</a>, et les <a href="https://policies.google.com/privacy">règles de confidentialité de Google</a> s'appliquent.</p>
+
+    <h2>4. Le service de connexion de Vertiq</h2>
+    <p>TikTok et Meta exigent qu'une étape de la connexion se fasse sur un serveur, avec la clé secrète de l'application. Vertiq utilise pour cela un petit service hébergé chez Cloudflare. Il reçoit uniquement le <b>code de connexion</b> temporaire (et, pour TikTok, le jeton de renouvellement), le transmet à TikTok ou à Meta avec la clé de l'application, puis renvoie le jeton obtenu à ton ordinateur. <b>Il n'enregistre rien</b> : aucun jeton, aucun compte, aucune vidéo. Les vidéos ne passent jamais par ce service. Comme tout hébergeur, Cloudflare peut conserver brièvement des données techniques de connexion (adresse IP, date). Voir la <a href="https://www.cloudflare.com/privacypolicy/">politique de confidentialité de Cloudflare</a>.</p>
+
+    <h2>5. Autres services, seulement si tu les utilises</h2>
+    <ul>
+      <li><b>Import par lien</b> : la vidéo est téléchargée depuis le site que tu indiques (Twitch, YouTube…) avec l'outil libre yt-dlp, téléchargé depuis GitHub.</li>
+      <li><b>Recherche de stickers GIPHY</b> : ta recherche est envoyée à GIPHY (<a href="https://giphy.com/privacy">confidentialité GIPHY</a>).</li>
+      <li><b>Recherche de sons Freesound</b> : ta recherche est envoyée à Freesound, avec ta propre clé.</li>
+      <li><b>Emojis animés</b> : téléchargés depuis GitHub (dépôt public de Microsoft). <b>Modèles de transcription</b> : téléchargés depuis Hugging Face.</li>
+    </ul>
+    <p>Ces services reçoivent les informations techniques de toute requête internet (adresse IP notamment), selon leurs propres règles.</p>
+
+    <h2>6. Partage et vente</h2>
+    <p>Nous ne vendons, ne louons et ne partageons aucune donnée, car nous n'en recevons pas. Les seules transmissions sont celles décrites ci-dessus, vers les services que tu choisis d'utiliser.</p>
+
+    <h2 id="suppression">7. Supprimer tes données</h2>
+    <p>Le développeur ne détient aucune de tes données, il n'y a donc rien à lui demander de supprimer. Pour tout effacer de ton côté :</p>
+    <ol>
+      <li>Dans Vertiq : <b>📤 Publier → Comptes…</b> → <b>Déconnecter</b> pour chaque réseau. Les jetons sont effacés de ton ordinateur.</li>
+      <li>Retire l'accès de Vertiq chez chaque plateforme :
+        <ul>
+          <li>Google : <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a></li>
+          <li>Facebook / Instagram : <a href="https://www.facebook.com/settings?tab=business_tools">Paramètres Facebook → Intégrations professionnelles</a> et <a href="https://www.instagram.com/accounts/manage_access/">Instagram → Applications et sites web</a></li>
+          <li>TikTok : dans l'application TikTok, Paramètres et confidentialité → Sécurité → Applications autorisées (« Manage app permissions »)</li>
+        </ul>
+      </li>
+      <li>Désinstalle Vertiq, puis supprime le dossier <code>%LOCALAPPDATA%\Vertiq</code> (projets récupérés, modèles, sons et stickers téléchargés, journaux).</li>
+    </ol>
+
+    <h2>8. Mineurs</h2>
+    <p>Vertiq ne s'adresse pas aux enfants. Pour connecter un compte, tu dois respecter l'âge minimum fixé par chaque plateforme.</p>
+
+    <h2>9. Tes droits</h2>
+    <p>Conformément au RGPD, tu disposes de droits d'accès, de rectification et d'effacement. Comme nous ne détenons aucune donnée te concernant, ces droits s'exercent directement auprès de Google, TikTok et Meta pour les données de tes comptes. Pour toute question : <a href="mailto:tacdevsupport@gmail.com">tacdevsupport@gmail.com</a>. Tu peux aussi saisir la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
+
+    <h2>10. Modifications</h2>
+    <p>Cette politique peut évoluer avec l'application. La date de mise à jour figure en haut de la page.</p>
+
+    <hr class="lang-separator">
+
+    <section id="en" lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: November 21, 2026</p>
+
+      <p class="note"><b>In short:</b> Vertiq runs on your computer. The developer does not collect, receive or store <b>any</b> personal data. Your videos and account connections stay on your PC. When you publish, videos go directly from your PC to YouTube, TikTok or Instagram.</p>
+
+      <h2>1. Who we are</h2>
+      <p>Vertiq is a free Windows application published by Tac ("we"). Contact: <a href="mailto:tacdevsupport@gmail.com">tacdevsupport@gmail.com</a>.</p>
+
+      <h2>2. How Vertiq handles your data</h2>
+      <ul>
+        <li><b>Your clips and videos</b> are opened, edited and exported on your computer and are never sent to the developer.</li>
+        <li><b>Automatic captions</b>: speech transcription runs on your computer. Audio is not sent anywhere.</li>
+        <li><b>No Vertiq account</b>, no usage analytics, no advertising, no tracking.</li>
+        <li><b>Logs and crash reports</b> are stored only on your computer (<code>%LOCALAPPDATA%\Vertiq</code>) and never sent automatically. They contain no tokens or passwords.</li>
+      </ul>
+
+      <h2>3. Connecting your YouTube, TikTok and Instagram accounts</h2>
+      <p>To publish, you connect <b>your own accounts</b> through each platform's official sign-in page (OAuth). Vertiq never sees your password. The access tokens it receives are stored <b>only on your computer</b>, encrypted by Windows (DPAPI, tied to your Windows session).</p>
+      <div class="table-scroll">
+      <table>
+        <tr><th>Platform</th><th>Requested scopes</th><th>Use</th></tr>
+        <tr><td>YouTube (Google)</td><td><code>youtube.upload</code>, <code>youtube.readonly</code></td><td>Upload the videos you choose to publish (title, description, privacy status, thumbnail); display your channel name in Vertiq.</td></tr>
+        <tr><td>TikTok</td><td><code>user.info.basic</code>, <code>video.publish</code></td><td>Display your TikTok name in Vertiq; publish the videos you choose.</td></tr>
+        <tr><td>Instagram (Meta)</td><td><code>instagram_basic</code>, <code>instagram_content_publish</code>, <code>pages_show_list</code>, <code>pages_read_engagement</code>, <code>business_management</code></td><td>Find the Instagram professional account linked to your Facebook Page and display its name; publish the Reels you choose.</td></tr>
+      </table>
+      </div>
+      <p>Vertiq uses this access only for actions <b>you</b> start: publishing or scheduling a video, and showing which account is connected. It does not read your other videos, messages, followers or analytics, and never posts without your action.</p>
+      <p><b>Google / YouTube:</b> Vertiq's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Vertiq uses YouTube API Services: by using them you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies.</p>
+
+      <h2>4. Vertiq's sign-in service</h2>
+      <p>TikTok and Meta require one sign-in step to happen on a server holding the app secret. Vertiq uses a small service hosted on Cloudflare for this. It receives only the temporary <b>authorization code</b> (and, for TikTok, the refresh token), exchanges it with TikTok or Meta using the app secret, and returns the resulting token to your computer. <b>It stores nothing</b>: no tokens, no accounts, no videos. Videos never go through this service. Like any host, Cloudflare may briefly keep technical connection data such as IP address and time (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>).</p>
+
+      <h2>5. Other services, only if you use them</h2>
+      <ul>
+        <li><b>Import from a link</b>: the video is downloaded from the site you enter (Twitch, YouTube…) using the open-source tool yt-dlp, downloaded from GitHub.</li>
+        <li><b>GIPHY sticker search</b>: your search terms are sent to GIPHY (<a href="https://giphy.com/privacy">GIPHY privacy</a>).</li>
+        <li><b>Freesound sound search</b>: your search terms are sent to Freesound with your own key.</li>
+        <li><b>Animated emoji</b> are downloaded from GitHub (Microsoft's public repository). <b>Transcription models</b> are downloaded from Hugging Face.</li>
+      </ul>
+      <p>These services receive the technical information of any internet request (such as IP address) under their own policies.</p>
+
+      <h2>6. Sharing and selling</h2>
+      <p>We do not sell, rent or share any data, because we do not receive any. The only transfers are those described above, to services you choose to use.</p>
+
+      <h2 id="deletion">7. Deleting your data</h2>
+      <p>The developer holds none of your data, so there is nothing to request from us. To remove everything on your side:</p>
+      <ol>
+        <li>In Vertiq: <b>📤 Publish → Accounts…</b> → <b>Disconnect</b> for each network. Tokens are erased from your computer.</li>
+        <li>Remove Vertiq's access on each platform:
+          <ul>
+            <li>Google: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a></li>
+            <li>Facebook / Instagram: <a href="https://www.facebook.com/settings?tab=business_tools">Facebook Settings → Business Integrations</a> and <a href="https://www.instagram.com/accounts/manage_access/">Instagram → Apps and websites</a></li>
+            <li>TikTok: in the TikTok app, Settings and privacy → Security → Manage app permissions</li>
+          </ul>
+        </li>
+        <li>Uninstall Vertiq and delete the <code>%LOCALAPPDATA%\Vertiq</code> folder (recovered projects, templates, downloaded sounds and stickers, logs).</li>
+      </ol>
+
+      <h2>8. Children</h2>
+      <p>Vertiq is not directed to children. To connect an account you must meet each platform's minimum age.</p>
+
+      <h2>9. Your rights</h2>
+      <p>Under the GDPR you have rights of access, rectification and erasure. Since we hold no data about you, these rights are exercised directly with Google, TikTok and Meta for your account data. Questions: <a href="mailto:tacdevsupport@gmail.com">tacdevsupport@gmail.com</a>.</p>
+
+      <h2>10. Changes</h2>
+      <p>This policy may change as the application evolves. The update date is shown at the top of this section.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Tac — Vertiq</span>
+      <a href="index.html">Accueil / Home</a>
+      <a href="conditions.html">Conditions / Terms</a>
+    </div>
+  </footer>
+</body>
+</html>

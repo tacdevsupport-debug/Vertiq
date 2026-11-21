@@ -1,0 +1,60 @@
+Site et contenus de ce dépôt : © 2026 Tac. Tous droits réservés.
+Les versions de Vertiq publiées dans les « Releases » sont distribuées sous le contrat de licence ci-dessous.
+
+----------------------------------------------------------------------
+
+CONTRAT DE LICENCE D'UTILISATEUR FINAL — VERTIQ
+
+Copyright © 2026 Tac. Tous droits réservés.
+
+Vertiq (le « Logiciel ») est un logiciel gratuit, distribué sans son code source. En installant ou en
+utilisant le Logiciel, vous acceptez le présent contrat. Si vous ne l'acceptez pas, n'installez pas le
+Logiciel.
+
+1. Licence accordée
+   Le titulaire des droits vous accorde gratuitement une licence personnelle, non exclusive et non
+   transférable d'installation et d'utilisation du Logiciel, pour un usage personnel ou professionnel,
+   y compris la création et la publication de vidéos, sans limite de durée.
+
+2. Restrictions
+   Sauf accord écrit du titulaire des droits, vous ne pouvez pas :
+   a) vendre ou louer le Logiciel, ou le distribuer contre une quelconque rémunération ;
+   b) redistribuer une version modifiée du Logiciel, ou le Logiciel sans le présent contrat ;
+   c) modifier, décompiler ou désassembler le Logiciel, sauf dans les cas où la loi l'autorise
+      expressément (notamment l'article L. 122-6-1 du Code de la propriété intellectuelle) ;
+   d) retirer ou modifier les mentions de droits d'auteur et de licences.
+
+   Vous pouvez en revanche partager librement et gratuitement l'installateur original, non modifié,
+   avec qui vous voulez (par exemple d'autres streamers), par tout moyen.
+
+3. Composants tiers
+   Le Logiciel contient des bibliothèques et contenus tiers, chacun soumis à sa propre licence (voir le
+   fichier THIRD_PARTY_NOTICES.md et le dossier « licenses » installés avec le Logiciel). Le présent
+   contrat ne restreint aucun des droits que ces licences vous accordent. En particulier, pour les
+   bibliothèques sous licence GNU LGPL (Qt, FFmpeg) : vous pouvez les remplacer par une version modifiée
+   compatible, et la restriction 2 c) ne s'applique pas aux modifications de ces bibliothèques ni à
+   l'analyse nécessaire pour déboguer de telles modifications.
+
+4. Vos contenus et vos comptes
+   Les vidéos que vous créez vous appartiennent. Vous êtes seul responsable des contenus que vous
+   utilisez (clips, sons, images, stickers) et de leur publication, ainsi que du respect des conditions
+   d'utilisation de YouTube, TikTok, Instagram, GIPHY et des autres services auxquels vous connectez le
+   Logiciel. Vos connexions sont enregistrées sur votre ordinateur, chiffrées par Windows. Le Logiciel
+   n'envoie vos données qu'aux services que vous choisissez de connecter et au service de connexion de
+   Vertiq, qui ne conserve rien (voir la politique de confidentialité).
+
+5. Absence de garantie
+   Le Logiciel est fourni « tel quel », sans garantie d'aucune sorte, expresse ou implicite, notamment
+   de bon fonctionnement, d'adéquation à un usage particulier ou de disponibilité des services tiers.
+
+6. Limitation de responsabilité
+   Dans toute la mesure permise par la loi, le titulaire des droits ne pourra être tenu responsable
+   d'aucun dommage direct ou indirect résultant de l'utilisation ou de l'impossibilité d'utiliser le
+   Logiciel, y compris la perte de données, de vidéos ou de comptes.
+
+7. Fin du contrat
+   Le contrat prend fin automatiquement si vous n'en respectez pas les termes. Vous devez alors
+   désinstaller le Logiciel.
+
+8. Droit applicable
+   Le présent contrat est soumis au droit français.
